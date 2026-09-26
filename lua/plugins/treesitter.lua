@@ -21,6 +21,7 @@ return {
 
 		local languages = {
 			"go",
+			"rust",
 			"c",
 			"lua",
 			"vim",
