@@ -11,59 +11,59 @@ return {
 			color_overrides = {
 				mocha = {
 					-- Backgrounds
-					base = "#0B0E1A",
-					mantle = "#080C15",
-					crust = "#060910",
+					base = "#080F24",
+					mantle = "#080F24",
+					crust = "#080F24",
 
 					-- Surfaces
-					surface0 = "#111525",
-					surface1 = "#161b30",
-					surface2 = "#1E3A5F",
+					surface0 = "#132338",
+					surface1 = "#132338",
+					surface2 = "#193653",
 
 					-- Overlays / inactive
-					overlay0 = "#1E3A5F",
-					overlay1 = "#2e4e70",
-					overlay2 = "#4a6080",
+					overlay0 = "#193653",
+					overlay1 = "#526B85",
+					overlay2 = "#9CB4CB",
 
 					-- Text
-					text = "#D0E0FF",
-					subtext1 = "#B0C8EE",
-					subtext0 = "#8AAACE",
+					text = "#C5D9ED",
+					subtext1 = "#E5F0FA",
+					subtext0 = "#9CB4CB",
 
 					-- Palette
-					blue = "#448AFF",
-					sapphire = "#00D4FF",
-					sky = "#4DD0E1",
-					teal = "#3FD89A",
-					green = "#3FD89A",
-					yellow = "#FFD54F",
-					peach = "#FF8A80",
-					red = "#FF6B6B",
-					maroon = "#CC5555",
-					mauve = "#B388FF",
-					pink = "#D1C4E9",
-					flamingo = "#FFE082",
-					rosewater = "#E3F2FD",
-					lavender = "#64B5F6",
+					blue = "#38A5F5",
+					sapphire = "#40D9E6",
+					sky = "#87E7EF",
+					teal = "#56E6B5",
+					green = "#56E6B5",
+					yellow = "#F2C66D",
+					peach = "#FFDA95",
+					red = "#F07189",
+					maroon = "#FFA0AE",
+					mauve = "#B49AF5",
+					pink = "#CDBAF9",
+					flamingo = "#FFDA95",
+					rosewater = "#E5F0FA",
+					lavender = "#80C5FA",
 				},
 			},
 
 			custom_highlights = function(c)
 				return {
-					CursorLine = { bg = "#111525" },   -- deep
+					CursorLine = { bg = "#132338" },   -- deep
 					CursorLineNr = { fg = c.sapphire, bold = true }, -- cyan, active line
 
-					-- Relative line numbers: dim (#4a6080 = inactive text role)
-					LineNr = { fg = "#4a6080" },
-					LineNrAbove = { fg = "#4a6080" },
-					LineNrBelow = { fg = "#4a6080" },
+					-- Relative line numbers: dim (#9CB4CB = inactive text role)
+					LineNr = { fg = "#9CB4CB" },
+					LineNrAbove = { fg = "#9CB4CB" },
+					LineNrBelow = { fg = "#9CB4CB" },
 
 					-- Comments: dim (inactive text)
-					Comment = { fg = "#4a6080", italic = true },
+					Comment = { fg = "#9CB4CB", italic = true },
 
 					-- Floats / popups
-					NormalFloat = { bg = "#080C15" },
-					FloatBorder = { fg = c.sapphire, bg = "#080C15" },
+					NormalFloat = { bg = "#080F24" },
+					FloatBorder = { fg = c.sapphire, bg = "#080F24" },
 
 					-- Telescope
 					TelescopeBorder = { fg = c.blue },
@@ -72,11 +72,11 @@ return {
 					TelescopePreviewBorder = { fg = c.mauve },
 
 					-- Search
-					Search = { fg = "#0B0E1A", bg = c.yellow, bold = true },
-					IncSearch = { fg = "#0B0E1A", bg = c.sapphire, bold = true },
+					Search = { fg = "#080F24", bg = c.yellow, bold = true },
+					IncSearch = { fg = "#080F24", bg = c.sapphire, bold = true },
 
 					-- Selection: muted (borders/selection role)
-					Visual = { bg = "#1E3A5F" },
+					Visual = { bg = "#193653" },
 
 					-- Sign column: transparent to respect blur
 					SignColumn = { bg = "NONE" },

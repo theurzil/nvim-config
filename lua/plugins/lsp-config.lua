@@ -21,6 +21,7 @@ return {
           "jsonls",
           "sqlls",
           "marksman",
+          "esbonio",
           "yamlls",
           "eslint",
           "emmet_language_server",
@@ -75,6 +76,12 @@ return {
         vim.lsp.config(server, { capabilities = capabilities })
       end
 
+      vim.lsp.config("esbonio", {
+        cmd = { "esbonio", "server" },
+        root_markers = { "conf.py", ".git" },
+        capabilities = capabilities,
+      })
+
       vim.lsp.config("emmet_language_server", {
         capabilities = capabilities,
         filetypes = {
@@ -91,7 +98,7 @@ return {
         },
       })
 
-      vim.lsp.enable(vim.list_extend(servers, { "emmet_language_server" }))
+      vim.lsp.enable(vim.list_extend(servers, { "emmet_language_server", "esbonio" }))
 
       -- Key Bindings using LSPSaga
       vim.keymap.set("n", "K", "<cmd>Lspsaga hover_doc<CR>")
